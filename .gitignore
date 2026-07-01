@@ -1,0 +1,26 @@
+# Ignore large unzipped binary files
+*.zip
+
+# Ignore fundamentals notebooks
+Fundamentals/
+
+# Ignore localized Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python caches
+__pycache__/
+*.pyc
+
+# Ignore OS-specific system files
+.DS_Store
+Thumbs.db
+
+# Ignore local agent and environment configurations
+.gemini/
+.agents/
+.idea/
+.vscode/
+
+# Ignore local execution checkpoints and logs
+checkpoint/
+*.log
